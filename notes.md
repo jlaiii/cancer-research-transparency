@@ -48,8 +48,9 @@ without seeing the originating lane's reasoning. All results were merged by scri
    the strongest id per fact.
 4. **9 trials with empty `published_doi`** carry a `note` explaining why; the test suite requires
    one or the other.
-5. **`data/registry_all.csv` (B1's 13,086-row sweep) is committed gzipped** so the headline count
-   is auditable without shipping a 3 MB CSV; the 5.7 MB raw JSON sample is excluded.
+5. **B1's 13,086-row registry sweep is committed gzipped as `data/registry_all.csv.gz`** so the
+   headline count is auditable without shipping the 3 MB CSV; the 5.7 MB raw JSON sample and the
+   G1 verification pull are excluded.
 
 ## What a critic would say, and the answer
 

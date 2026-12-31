@@ -4,3 +4,4 @@ __pycache__/
 data/trials_raw/
 data/doi_cache/
 team-work/*/tmp/
+team-work/B1-trial-reporting/registry_all.csv
