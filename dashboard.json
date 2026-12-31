@@ -1,0 +1,54 @@
+{
+  "title": "Cancer Research Transparency & Pharmaceutical Accountability",
+  "updated": "31 December 2026",
+  "repo": "https://github.com/jlaiii/cancer-research-transparency",
+  "kicker": "Plain-language front page",
+  "headline": "We checked what cancer research actually reports.<br>Here is what holds up &mdash; and what does not.",
+  "lede": "An independent investigation: 104 findings from 185 primary sources, 10 research lanes and a separate verification wave that re-tested 24 headline claims. Every card links to the record it rests on.",
+  "verdict_title": "The short answer",
+  "verdict_html": "<p><strong>No claim that a cancer cure has been suppressed survived the record.</strong> What the evidence does show is that two-thirds of completed cancer trials never post results, most approvals rest on surrogate endpoints, and prices follow patent life rather than benefit &mdash; while in a few diseases the gains are genuinely large. Nothing here proves intent: a conflict, a price or a retraction is a fact, not a motive.</p>",
+  "tiles": [
+    {"n": "104", "l": "findings, each with a primary source"},
+    {"n": "65.9%", "l": "of completed cancer trials have no results posted"},
+    {"n": "20 / 4", "l": "headline claims re-checked: 20 verified, 4 corrected"},
+    {"n": "0", "l": "findings of deliberate suppression"}
+  ],
+  "sections": {
+    "PE": {"label": "Pharma economics", "short": "economics"},
+    "CTT": {"label": "Trial transparency", "short": "transparency"},
+    "TE": {"label": "Treatment effectiveness", "short": "effectiveness"},
+    "SI": {"label": "Scientific integrity", "short": "integrity"},
+    "UR": {"label": "Suppressed / overlooked", "short": "overlooked"},
+    "PF": {"label": "Public funding", "short": "funding"}
+  },
+  "teams": {
+    "A1-pharma-economics": "Team A1 · company filings",
+    "A2-conflicts": "Team A2 · conflicts of interest",
+    "B1-trial-reporting": "Team B1 · registry counts",
+    "B2-outcome-switching": "Team B2 · endpoints",
+    "C1-effectiveness": "Team C1 · trial results",
+    "C2-cost": "Team C2 · cost and price",
+    "C3-emerging": "Team C3 · translation",
+    "D1-fraud": "Team D1 · integrity cases",
+    "E1-suppression": "Team E1 · suppression claims",
+    "F1-public-funding": "Team F1 · public funding"
+  },
+  "glossary": [
+    ["Primary source", "The original record: a filing, a registry entry, a trial paper, a retraction notice. Not a news article about it."],
+    ["Surrogate endpoint", "A proxy like 'tumour shrinkage' or 'progression-free survival'. It is not proof that patients live longer."],
+    ["CONFIRMED / SUPPORTED / UNRESOLVED / DISPROVEN", "How well the record supports a finding. DISPROVEN means we tested a suspicion and it was wrong - kept on purpose."],
+    ["Deliberate suppression", "Withholding a useful result on purpose, shown by a document. No finding met this bar."]
+  ],
+  "files": [
+    ["report.md", "The full report", "12 sections: summary, findings, limits, next steps"],
+    ["PLAIN_SUMMARY.md", "The one-page summary", "The same story in print, no jargon"],
+    ["FINDINGS_INDEX.md", "Curated findings index", "The findings that carry the report"],
+    ["data/findings.csv", "The evidence database", "104 findings, machine-readable, tested"],
+    ["SOURCES.md", "Sources", "185 URLs with publisher, date and status"],
+    ["reports/verified-cases.md", "Independent re-checks", "24 claims re-tested: 20 verified, 4 corrected"],
+    ["reports/unresolved-questions.md", "What could not be settled", "Every open question and what would settle it"]
+  ],
+  "results_note": "Filter by badge or area, or type a word. Every card's detail block gives the alternative explanation tested and the source link.",
+  "method_note": "Ten specialist lanes worked at once on separate questions, a script merged their findings, and five separate lanes then tried to break the 24 headline claims from primary records. Four claims were corrected - the corrections are recorded, not hidden.",
+  "footer": "Independent research, no funding. Findings describe records, not motives. MIT licence - reuse with the finding ids attached."
+}

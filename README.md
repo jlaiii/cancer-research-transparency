@@ -7,11 +7,15 @@ and the accessibility of cancer treatments.
 **Date of investigation: 2026-12-31.** No funding, no sponsor, no institutional affiliation.
 Every finding points to a primary source that a sceptical reader can open in one hop.
 
-## Read this first
+## Start here
+
+**Plain-language front page:** [`index.html`](index.html) (open in a browser) · **one-pager:**
+[`PLAIN_SUMMARY.md`](PLAIN_SUMMARY.md) · **full report:** [`report.md`](report.md)
 
 | If you want… | Open |
 |---|---|
-| The whole answer | [`report.md`](report.md) — 12 sections, executive summary to next steps |
+| The whole answer | [`index.html`](index.html) (cards, filters) or [`report.md`](report.md) — 12 sections |
+| The corrections made after verification | [`CHANGELOG.md`](CHANGELOG.md) |
 | What was actually measured | [`METHODOLOGY.md`](METHODOLOGY.md) |
 | The evidence database | [`FINDINGS.md`](FINDINGS.md) (104 findings) and [`data/findings.csv`](data/findings.csv) |
 | Every source | [`SOURCES.md`](SOURCES.md) — 185 URLs, publisher, date, what it evidences |
@@ -55,7 +59,12 @@ reports/               executive-summary.md, verified-cases.md, unresolved-quest
 scripts/               trial_comparison.py, publication_verification.py, source_validation.py,
                        aggregate_findings.py, build_sources.py, build_research_md.py,
                        apply_verification.py
+index.html             plain-language front page, generated from reports/findings.json
+dashboard.json         the wording on that page
+PLAIN_SUMMARY.md       one-page summary, no jargon
+CHANGELOG.md           every correction and why
 tests/                 test_data_integrity.py (13 checks, stdlib unittest)
+.github/workflows/     CI: tests + front-page freshness + register consistency
 team-work/             the 10 lane reports + 5 verification lanes (raw working record)
 ```
 
@@ -74,6 +83,8 @@ Categories: `documented-misconduct`, `conflict-of-interest`, `poor-methodology`,
 
 ```bash
 python3 scripts/aggregate_findings.py      # merge team-work/*/findings.json -> data/findings.csv|json
+python3 scripts/build_front_register.py    # data/findings.json -> reports/findings.json
+python3 scripts/make_dashboard.py          # reports/findings.json + dashboard.json -> index.html
 python3 scripts/build_sources.py           # team-work/*/sources.md -> SOURCES.md + metadata.json
 python3 scripts/build_research_md.py       # data/findings.json -> research/*.md + FINDINGS.md
 python3 scripts/trial_comparison.py        # re-fetch 19 trials from ClinicalTrials.gov v2

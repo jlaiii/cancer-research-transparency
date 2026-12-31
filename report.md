@@ -123,7 +123,7 @@ acquisitions: Pfizer–Seagen $44.2bn ($19.9bn in-process R&D); BMS–Karuna $14
 acquired-IPR&D charge) (`A1-PHARMA-009`).
 
 **The clock is exclusivity.** Merck dates Keytruda's US compound patent to December 2028 (EU
-exclusivity 2031) and expects its selection for Medicare price negotiation in 2026 with a price
+exclusivity 2031; two further patents in the same family run to May/November 2029) and expects its selection for Medicare price negotiation in 2026 with a price
 from 1 January 2028 (`A1-PHARMA-005/010`). Because it is a BLA-licensed biologic (BLA125514) it
 does not appear in the FDA Orange Book at all — the Orange Book has zero rows for pembrolizumab,
 nivolumab, atezolizumab or durvalumab. The patent-thicket problem is measurable only for small
@@ -142,7 +142,7 @@ records for 63 of 355 approvals, with peer-reviewed estimates spanning $113m to 
 (`C2-001/002/003`, corrected after verification).
 
 **Conflicts of interest.** 15,585 US medical oncologists received 2,209,337 payments totalling
-$509.2m in 2014–2019; consulting payments grew an estimated 13.7% a year; in 2018, 139 oncologists
+$509.2m in 2014–2019; the total value of consulting payments grew an estimated 13.7% a year (consulting was 2.8% of payment volume, 31.1% of value); in 2018, 139 oncologists
 (1% of 10,620) received 37% of all payments (`A2-LTR-002`, corrected totals after verification).
 46.4% of NCCN guideline panelists reported at least one financial conflict (`A2-LTR-006`); only
 39.5% of 418 publications by the 50 highest-paid physicians fully disclosed relevant ties when
@@ -265,7 +265,7 @@ survival gain (`C3-LTR-010`). Magrolimab, promoted on mouse and phase 1b data, f
 | Case | What the record establishes | Finding | Status |
 |------|-----------------------------|---------|--------|
 | Image duplication prevalence | 782 of 20,621 Western-blot papers (3.8%) had ≥1 figure with inappropriate duplication; journal rates 0.3%–12.4% (PLoS One 4.3% excluded); no single cancer-biology rate reported | `D1-FRAUD-001` | CONFIRMED |
-| Dana-Farber, Jan 2024 | 22 Jan 2024: 6 retraction requests + 31 corrections across Glimcher, Hahn, Ghobrial, Anderson; 16 papers under review; 3 cleared. Notices describe figure-assembly errors, one author disagreed | `D1-FRAUD-002/003` | CONFIRMED |
+| Dana-Farber, Jan 2024 | 22 Jan 2024: 6 retraction requests + 31 corrections across Glimcher, Hahn, Ghobrial, Anderson; 16 papers under review; 3 cleared. Notices describe figure-assembly errors, one author disagreed. Notice existence re-confirmed (Science DOI; Leukemia PMID 39438590); a lane's count of 'at least nine' notices could not be reproduced in two re-checks | `D1-FRAUD-002/003` | CONFIRMED |
 | Anil Potti / Duke | ORI finding of research misconduct 9 Nov 2015 (80 FR 69230), nine papers, settlement neither admits nor denies. The $112.5m Duke FCA settlement (25 Mar 2019) is a separate matter (Airway Physiology Lab technician, 30 grants) and does not name Potti | `D1-FRAUD-004/005` | CONFIRMED |
 | Tumor Biology mass retraction | April 2017: 107 articles retracted because the publisher had "strong reason to believe that the peer review process was compromised"; a 16 June 2017 update notes some authors were not at fault; cause was fake peer review | `D1-FRAUD-006` | CONFIRMED |
 | Paper mills | ML screen flagged 261,245 of 2,647,471 cancer papers (9.87%) as textually resembling retracted papers — authors warn of ~30% false positives; a 2026 preprint puts cancer retractions at 0.28% of 2.72m Scopus papers | `D1-FRAUD-007/009` | SUPPORTED |
