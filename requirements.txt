@@ -1,0 +1,4 @@
+# No third-party dependencies are required for the analysis scripts (stdlib only).
+# Optional, for development:
+# pytest>=8.0
+# jsonschema>=4.0

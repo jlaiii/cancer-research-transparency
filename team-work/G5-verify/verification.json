@@ -1,0 +1,68 @@
+[
+  {
+    "claim_id": "V20",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/32534647/ (Lancet 2020;395:1855-1865, doi:10.1016/S0140-6736(20)30366-4; Europe PMC abstract accessed 2026-12-31)",
+    "record_says": "\"861 patients from 43 international centres worldwide ... were randomly assigned to receive 600 mg aspirin daily or placebo\" (427/434). \"40 (9%) of 427 participants who received aspirin developed colorectal cancer compared with 58 (13%) of 434 who received placebo. Intention-to-treat Cox proportional hazards analysis revealed a significantly reduced hazard ratio (HR) of 0.65 (95% CI 0.43-0.97; p=0.035)\". \"followed for a mean of 10 years\". \"Funding: Cancer Research UK, European Union, MRC, NIHR, Bayer Pharma AG, Barbour Foundation.\" Design: \"double-blind, randomised, placebo-controlled\".",
+    "problem_with_claim": "Nothing material. (1) Funding list omits the Barbour Foundation. (2) \"took aspirin 600 mg/day for two years\" is the intervention period, not the follow-up (mean 10 years, up to 20). Design is double-blind placebo-controlled, not open-label - no open-label caveat applies.",
+    "corrections_or_updates": "No correction/retraction. Later CaPP3 trial (Lancet Gastroenterol Hepatol 2026, doi:10.1016/S2468-1253(26)00114-7, PMID 42425127) reports 100 mg and 300 mg daily non-inferior to 600 mg, so 600 mg is no longer the recommended dose; does not change the CAPP2 result.",
+    "alternative_explanation": "Effect driven by the per-protocol group (HR 0.56, 0.34-0.91 in the 509 who completed 2 years) vs ITT HR 0.65; benefit is colorectal-specific - non-colorectal Lynch cancers 36 vs 36, no effect, and all-Lynch-cancers ITT not significant. Absolute risk 13% to 9% (~4 fewer CRC per 100 over 10 years) against 600 mg/day aspirin bleeding risk. p=0.035 on a 10-year analysis is a fragile basis for a population recommendation.",
+    "corrected_claim_text": "In the double-blind, placebo-controlled CAPP2 trial, 861 people with Lynch syndrome were randomised to aspirin 600 mg/day or placebo for a mean of ~2 years and followed for a mean of 10 years; colorectal cancer occurred in 40/427 vs 58/434 (ITT HR 0.65, 95% CI 0.43-0.97, p=0.035; per-protocol HR 0.56). Non-colorectal Lynch cancers showed no effect. Funded by Cancer Research UK, EU, MRC, NIHR, Bayer Pharma AG and the Barbour Foundation."
+  },
+  {
+    "claim_id": "V21",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/28978555/ (BMJ 2017;359:j4530, doi:10.1136/bmj.j4530; Europe PMC abstract accessed 2026-12-31)",
+    "record_says": "\"From 2009 to 2013, the EMA approved the use of 48 cancer drugs for 68 indications ... At the time of market approval, there was significant prolongation of survival in 24 of the 68 (35%). The magnitude of the benefit on overall survival ranged from 1.0 to 5.8 months (median 2.7 months).\" \"Of the 68 cancer indications with EMA approval, and with a median of 5.4 years' follow-up (minimum 3.3 years, maximum 8.1 years), only 35 (51%) had shown a significant improvement in survival or quality of life, while 33 (49%) remained uncertain.\"",
+    "problem_with_claim": "Nothing. All numbers match to the same precision. Framing note only: the 51% counts survival OR quality of life, so only 24/68 (35%) had an OS gain at approval; the claim does not conflate these.",
+    "corrections_or_updates": "None found in PubMed/Europe PMC; comments (BMJ j4528; Nature 2018;556:151) but no numeric revision. Scope is EMA approvals 2009-2013 only.",
+    "alternative_explanation": "\"Uncertain\" means absence of mature randomised OS/QoL data, not proven absence of benefit; 8/68 (12%) were approved on a single-arm study. The 35% is generous: of 23 scoreable survival gains only 11 (48%) met the ESMO-MCBS threshold for clinical meaningfulness. Crossover in post-approval trials biases OS against the experimental arm.",
+    "corrected_claim_text": "Davis et al. (BMJ 2017) found that of 68 cancer indications approved by the EMA in 2009-13, 24 (35%) had a significant overall-survival gain at approval, median 2.7 months (range 1.0-5.8); after a median 5.4 years' follow-up, 33 (49%) still had no conclusive evidence of a survival or quality-of-life benefit, and only 11 of 23 scoreable survival gains were judged clinically meaningful."
+  },
+  {
+    "claim_id": "V22",
+    "verdict": "PARTIALLY-VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/29710180/ (Marquart, Chen, Prasad, JAMA Oncol 2018;4:1093-1098, doi:10.1001/jamaoncol.2018.1660) and https://pubmed.ncbi.nlm.nih.gov/31050774/ (Haslam, Prasad, JAMA Netw Open 2019;2:e192535, doi:10.1001/jamanetworkopen.2019.2535); accessed 2026-12-31",
+    "record_says": "Marquart: genome-targeted therapy 2018: 4.90% (95% CI 4.85-4.95) estimated to benefit; eligible 50,811 of 609,640 = 8.33%; 31 drugs, 38 indications, Jan 2006-Jan 2018. Haslam: checkpoint inhibitors, 6 drugs, 14 indications, Mar 2011-Aug 2018: eligible 43.63% (43.51-43.75); responders 12.46% (12.37-12.54) in 2018.",
+    "problem_with_claim": "Numbers correct; attribution wrong. The 4.90%/8.33% genome-targeted paper is Marquart, Chen & Prasad (JAMA Oncol 2018), not \"Haslam & Prasad\"; the checkpoint paper is Haslam & Prasad, JAMA Network Open 2019, not 2018. Both are cross-sectional estimates for all US patients with advanced/metastatic cancer in a year, and \"benefited\" = biomarker prevalence x label response rate, not observed durable benefit.",
+    "corrections_or_updates": "Erratum for the JAMA Oncol paper (2018;4(10):1439, doi:10.1001/jamaoncol.2018.4091) is titled \"Missing Conflict of Interest Disclosure\" - no numeric change. No correction for the checkpoint paper.",
+    "alternative_explanation": "Figures are snapshots of the FDA approval calendar rather than stable properties of the therapies; the denominator is all patients with advanced cancer including those too frail to treat, so both are population ceilings. No single later re-estimate verified; later approvals (2019+) have expanded eligibility beyond these 2018 figures.",
+    "corrected_claim_text": "Two 2018 cross-sectional FDA-label analyses estimated that, of all US patients with advanced cancer in 2018, 4.90% would benefit from genome-targeted therapy (8.33% eligible; Marquart, Chen & Prasad, JAMA Oncol 2018) and 12.46% would respond to checkpoint inhibitors (43.63% eligible; Haslam & Prasad, JAMA Netw Open 2019) - model-based estimates from label response rates, not observed outcomes, and specific to the 2018 approval landscape."
+  },
+  {
+    "claim_id": "V23",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/31562797/ (Larkin J et al., NEJM 2019;381:1535-1546, doi:10.1056/NEJMoa1910836; PubMed abstract accessed 2026-12-31)",
+    "record_says": "\"At a minimum follow-up of 60 months ... Overall survival at 5 years was 52% in the nivolumab-plus-ipilimumab group and 44% in the nivolumab group, as compared with 26% in the ipilimumab group\" (HR for death 0.52 combination vs ipilimumab; 0.63 nivolumab vs ipilimumab; median OS not reached vs 36.9 vs 19.9 months).",
+    "problem_with_claim": "Nothing in the cited comparison. Omits the third arm (nivolumab alone, 44%) and the population detail (previously untreated unresectable stage III/IV, n=945 randomised 1:1:1), so a two-arm contrast is presented for a three-arm trial.",
+    "corrections_or_updates": "No correction/retraction; 5-year landmark rates remain 52%/44%/26% in later updates (6.5-year and 7.5-year follow-up analyses; e.g. Eur J Cancer 2024, doi:10.1016/j.ejca.2024.115099 uses 7.5-year data). Combination median OS remains not reached.",
+    "alternative_explanation": "\"52% vs 26%\" implies the whole gain comes from adding ipilimumab, when 44% is achievable with nivolumab alone; the incremental 8 percentage points cost substantially more grade 3-4 immune-related toxicity. Trial sponsored by Bristol-Myers Squibb, selected good-performance-status population.",
+    "corrected_claim_text": "In the three-arm CheckMate 067 trial (n=945, previously untreated advanced melanoma), 5-year overall survival was 52% with first-line nivolumab plus ipilimumab, 44% with nivolumab alone, and 26% with ipilimumab alone (HR for death 0.52 for the combination vs ipilimumab; Larkin et al., NEJM 2019)."
+  },
+  {
+    "claim_id": "V24",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/32955177/ (NEJM 2020;383:1711-1723, doi:10.1056/NEJMoa2027071) and https://pubmed.ncbi.nlm.nih.gov/37272535/ (NEJM 2023;389:137-147, doi:10.1056/NEJMoa2304594); accessed 2026-12-31",
+    "record_says": "2020: overall population \"89% ... and 52% ... were alive and disease-free at 24 months (overall hazard ratio ... 0.20)\"; primary endpoint stage II-IIIA \"90% ... and 44% ... (HR 0.17)\". 2023: stage II-IIIA \"5-year overall survival was 85% ... and 73% (HR 0.49)\"; overall \"88% ... and 78% (HR 0.49)\". 682 randomised, osimertinib 80 mg daily for 3 years, \"Funded by AstraZeneca\".",
+    "problem_with_claim": "Nothing numerically; every percentage and HR matches. Scope note: 52% to 89% (HR 0.20) is the overall stage IB-IIIA secondary analysis, while the primary endpoint was stage II-IIIA DFS (44% to 90%, HR 0.17). Claim omits industry sponsorship and that the OS comparison is post-crossover.",
+    "corrections_or_updates": "No correction/retraction; correspondence NEJM 2023;389(14):1341-1342 (doi:10.1056/NEJMc2309385) without numeric change. OS analysis post-dates DFS; control-arm 5-year OS reflects post-recurrence therapy including osimertinib after unblinding.",
+    "alternative_explanation": "Large early DFS gain (HR 0.17-0.20) with a much smaller relative OS gain (HR 0.49; 73% to 85%) is the signature of effective salvage therapy in the control arm: OS understates the true effect while DFS overstates it, since any recurrence counts as a DFS event even when salvage cures. Three years of osimertinib cost is outside the claim; population is industry-funded and highly selected.",
+    "corrected_claim_text": "In ADAURA (n=682, resected stage IB-IIIA EGFR-mutated NSCLC), adjuvant osimertinib for 3 years improved 24-month disease-free survival from 52% to 89% overall (HR 0.20; primary endpoint stage II-IIIA: 44% to 90%, HR 0.17) and 5-year overall survival from 78% to 88% overall (HR 0.49; stage II-IIIA 73% to 85%); funded by AstraZeneca."
+  },
+  {
+    "claim_id": "V25",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/24552317/ (Gilbert MR et al., NEJM 2014;370:699-708, doi:10.1056/NEJMoa1308573; Europe PMC abstract accessed 2026-12-31)",
+    "record_says": "\"A total of 978 patients were registered, and 637 underwent randomization. There was no significant difference in the duration of overall survival ... (median, 15.7 and 16.1 months, respectively; hazard ratio for death in the bevacizumab group, 1.13). Progression-free survival was longer in the bevacizumab group (10.7 months vs. 7.3 months; hazard ratio for progression or death, 0.79).\" \"an increased symptom burden, a worse quality of life, and a decline in neurocognitive function were more frequent in the bevacizumab group.\" \"Progression-free survival was prolonged but did not reach the prespecified improvement target.\" Funded by the National Cancer Institute; NCT00884741.",
+    "problem_with_claim": "Nothing; \"below the prespecified target\" is the authors' own framing (target was a 30% reduction in risk of progression or death).",
+    "corrections_or_updates": "None found; no retraction or correction. Parallel AVAglio (NEJM 2014;370:709-722, doi:10.1056/NEJMoa1308345, PMID 24552318): PFS 10.6 vs 6.2 months, HR 0.64; OS 72.4% vs 66.3% at 1 year, HR 0.88 (p=0.10); grade >=3 adverse events 66.8% vs 51.3%, and baseline QoL maintained longer with bevacizumab.",
+    "alternative_explanation": "AVAglio's larger PFS effect versus RTOG 0825's HR 0.79 reflects endpoint definition and assessment schedule, plus the pseudoresponse artifact of anti-VEGF imaging change; neither trial improved OS. AVAglio does not rescue the drug for survival - it shows PFS in glioblastoma is a soft endpoint.",
+    "corrected_claim_text": "In RTOG 0825 (n=637 randomised), adding bevacizumab to radiotherapy plus temozolomide in newly diagnosed glioblastoma prolonged progression-free survival (10.7 vs 7.3 months, HR 0.79) but missed the prespecified improvement target, did not improve overall survival (15.7 vs 16.1 months, HR 1.13), and worsened patient-reported quality of life and neurocognitive function; the parallel AVAglio trial reported a larger PFS effect (HR 0.64) with no OS gain (HR 0.88)."
+  }
+]

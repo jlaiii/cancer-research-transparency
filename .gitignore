@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/trials_raw/
+data/doi_cache/
+team-work/*/tmp/

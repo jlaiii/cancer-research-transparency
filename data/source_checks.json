@@ -1,0 +1,1325 @@
+[
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427225000039/bmy-20241231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115225000020/abbv-20241231.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000310158/us-gaap/ResearchAndDevelopmentExpense.json",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000014272/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000078003/us-gaap/Revenues.json",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.fda.gov/media/76860/download",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://data.cms.gov/sites/default/files/2026-06/6616fc91-eb70-404c-9f27-1448e47a3a73/DSD_PTB_RY26_P06_V10_DYT24_HCPCS-%20260602.csv",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data-viewer",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40372720/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42814417/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014750/azn-20241231x20f.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28207928/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33377904/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35559912/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27389914/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34965511/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35696634/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.propublica.org/article/doctor-jose-baselga-cancer-researcher-corporate-financial-ties",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.propublica.org/article/memorial-sloan-kettering-official-jose-baselga-resigns-after-failing-to-disclose-industry-ties",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.propublica.org/article/memorial-sloan-kettering-cancer-center-disclosing-industry-ties-email",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.propublica.org/article/memorial-sloan-kettering-leaders-violated-conflict-of-interest-rules",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://apnews.com/article/2942f850608941038a449f46aaa743c5",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://icmje.org/downloads/coi_disclosure.docx",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37962731/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32497271/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33982829/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26940233/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39647696/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17326054/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42623089/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&filter.overallStatus=COMPLETED&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL%20AND%20AREA%5BPrimaryCompletionDate%5DRANGE%5B2016-01-01%2C2021-12-31%5D&pageSize=1000&fields=NCTId,BriefTitle,OverallStatus,HasResults,LeadSponsorName,LeadSponsorClass,PrimaryCompletionDate,PrimaryCompletionDateType,ResultsFirstPostDate,ResultsFirstPostDateType,StudyType,Phase,EnrollmentCount,StartDate,CompletionDate&countTotal=true",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&filter.overallStatus=COMPLETED&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL%20AND%20AREA%5BPrimaryCompletionDate%5DRANGE%5B2016-01-01%2C2021-12-31%5D%20AND%20AREA%5BHasResults%5Dtrue&countTotal=true&pageSize=1&fields=NCTId",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-11/subpart-B/section-11.22",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/policy/fdaa-801-final-rule",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/science-research/fdas-role-clinicaltrialsgov-information/clinicaltrialsgov-notices-noncompliance",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/civil-money-penalties-relating-clinicaltrialsgov-data-bank",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.statnews.com/wp-content/uploads/2024/02/FDA-2023-P-0660-0001_attachment_1.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02106546",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01479244",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01480479",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT03099499",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01186991",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT03045406",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/science-research/clinical-trials-and-human-subject-protection/clinicaltrialsgov-compliance",
+    "origin": "SOURCES.md",
+    "status": 404,
+    "method": "HEAD",
+    "ok": false
+  },
+  {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=algenpantucel-L",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "GET",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1001/jama.291.20.2457",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1093/annonc/mdw682",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1200/JCO.2015.62.4148",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1038/s41598-017-09553-y",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1001/jamanetworkopen.2023.13819",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1186/s12885-022-09334-5",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1038/s41571-022-00636-y",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1001/jamainternmed.2019.0583",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1001/jama.2024.2396",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1001/jamanetworkopen.2025.2026",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "http://web.archive.org/web/20111120034536/http://www.fda.gov:80/NewsEvents/Newsroom/PressAnnouncements/ucm280536.htm",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/media/79525/download",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.federalregister.gov/documents/2012/02/27/2012-4424/final-decision-on-withdrawal-of-breast-cancer-indication-for-avastin-bevacizumab-following-public",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1016/j.isci.2026.118483",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1001/jamaoncol.2026.2661",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01627197",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/int/studies/NCT06425991/history",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa1910836",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1200/JCO.21.00174",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa2304594",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa2027071",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1182/blood.2022018893",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1200/JCO.23.02786",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1016/S0140-6736(16",
+    "origin": "SOURCES.md",
+    "status": 404,
+    "method": "HEAD",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa072113",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa1308573",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1093/neuonc/noab011",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa1707358",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1093/nop/npae091",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1001/jamaoncol.2018.1660",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1001/jamanetworkopen.2019.2535",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1136/bmj.j4530",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1200/JCO.2004.12.170",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02511106",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02348216",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1007/s10549-011-1725-6",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1007/s00292-023-01264-8",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa2411680",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01844505",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26928437/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7054832/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28978555/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://link.springer.com/article/10.1057/biosoc.2010.40",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8855407/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34196656/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32534647/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35608580/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=dichloroacetate%20cancer&pageSize=40",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=aspirin%20lynch%20syndrome&pageSize=15",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.federalregister.gov/documents/2012/02/27/2012-4424/final-decision-on-withdrawal-of-breast-cancer-indication-for-avastin-bevacizumab",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31651981/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.roche.com/media/releases/med-cor-2021-03-08",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25068501/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27898978/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.nature.com/articles/nbt.2786",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://go.bio.org/rs/490-EHZ-999/images/Clinical%20Development%20Success%20Rates%202006-2015%20-%20BIO,%20Biomedtracker,%20Amplion%202016.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1093/biostatistics/kxx069",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1093/biostatistics/kxy072",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.nature.com/articles/483531a",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://elifesciences.org/articles/71601",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa1103782",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1016/S0140-6736(23",
+    "origin": "SOURCES.md",
+    "status": 404,
+    "method": "HEAD",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05933577",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-afamitresgene-autoleucel-unresectable-or-metastatic-synovial-sarcoma",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1056/NEJMoa2200075",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1200/JCO-25-00617",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://doi.org/10.1182/blood.2024027408",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04313881",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1186/s12967-019-1976-2",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.nature.com/articles/nrd3439-c1",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.nature.com/articles/s41586-023-06063-y",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941872/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.science.org/content/article/errors-found-dozens-papers-top-scientists-dana-farber-cancer-institute",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.thecrimson.com/article/2024/1/22/dana-farber-issues-corrections/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.science.org/doi/10.1126/science.adp1104",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://aacrjournals.org/cancerres/article/84/6/940/735005/Retraction-Cytokines-Modulate-Telomerase-Activity",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38486482/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://aacrjournals.org/cancerres/article/84/6/939/735006/Retraction-Nuclear-Factor-B-p65-Mediates-Tumor",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.nature.com/articles/s41375-024-02443-z",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Anderson%20KC%22%20AND%20PUB_TYPE%3A%22Retraction%22",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.federalregister.gov/documents/2015/11/09/2015-28437/findings-of-research-misconduct",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.justice.gov/usao-mdnc/pr/duke-university-agrees-pay-us-1125-million-settle-false-claims-act-allegations-related",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://link.springer.com/article/10.1007/s13277-017-5487-6",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://link.springer.com/content/pdf/10.1007/s13277-017-5487-6.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://retractionwatch.com/2017/04/20/new-record-major-publisher-retracting-100-studies-cancer-journal-fake-peer-reviews/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.science.org/content/article/china-cracks-down-after-investigation-finds-massive-peer-review-fraud",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.bmj.com/content/392/bmj-2025-087581",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12853418/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775811v1.full",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29451549/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644871/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.thecrimson.com/article/2024/4/21/dana-farber-paper-retracted-discrepancies/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://retractionwatch.com/2016/04/19/one-in-25-papers-contains-inappropriately-duplicated-images-screen-finds/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://retractionwatch.com/2015/11/07/its-official-anil-potti-faked-data-say-feds/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29528792/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24938562/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24552318/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24417499/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32437507/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29106665/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/724445/000155837025008021/bzyr-20250228x10k.htm",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/antineoplastons-pdq",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "http://www.circare.org/info/bri/burzynskiresearchinstitute_fdawl_20131203.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.courtlistener.com/opinion/1723089/texas-state-board-of-medical-examiners-v-burzynski/",
+    "origin": "SOURCES.md",
+    "status": 202,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=antineoplaston",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7033783/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://supreme.justia.com/cases/federal/us/442/544/",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=dichloroacetate%20cancer",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.fic.nih.gov/News/GlobalHealthMatters/july-august-2013/Pages/sequestration-nih-spending-cuts.aspx",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.nih.gov/about-nih/nih-director/driving-innovation-through-federal-investments",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://api.reporter.nih.gov/v2/projects/search",
+    "origin": "SOURCES.md",
+    "status": 405,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://clinicaltrials.gov/study/NCT00369629",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.supremecourt.gov/xmls/archive/12-398.xml",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://officeofbudget.od.nih.gov/pdfs/FY27/Approp%20History%20by%20IC%20FY%202020%20-%20FY%202026_final.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.cancer.gov/about-nci/budget/fact-book/data/recent-fiscal-year",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://aacrjournals.org/cancerdiscovery/article/14/12/2317/750143/Advancing-Global-Health-Equity-in-Oncology",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878010/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29440428/",
+    "origin": "SOURCES.md",
+    "status": 203,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7642989/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.gao.gov/assets/820/818706.pdf",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.federalregister.gov/documents/2015/06/26/2015-15657/prospective-grant-of-exclusive-license-the-development-of-an-anti-cd19-chimeric-antigen-receptor-car",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.techtransfer.nih.gov/sites/default/files/documents/pdfs/NIH_Decision_Xtandi_March-In_Request(2023",
+    "origin": "SOURCES.md",
+    "status": 404,
+    "method": "HEAD",
+    "ok": false
+  },
+  {
+    "url": "https://www.lifesciencesperspectives.com/wp-content/uploads/sites/10/2024/02/HHS-letter-Feb-2024.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370755/",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.healthaffairs.org/content/forefront/drugs-don-t-work-if-people-can-t-afford-them-high-price-tisagenlecleucel",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://cdn.aglty.io/phrma/Report%20-%20PhRMA%202025%20Annual%20Membership%20Survey%20-%20July%202025.pdf",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2804378",
+    "origin": "SOURCES.md",
+    "status": 403,
+    "method": "GET",
+    "ok": false
+  },
+  {
+    "url": "https://www.federalregister.gov/api/v1/documents/2015-15657.json",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.techtransfer.nih.gov/policy/policies-reports",
+    "origin": "SOURCES.md",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1016/S0140-6736(16)32616-2",
+    "origin": "findings.csv:C1-LTR-005",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://doi.org/10.1016/S0140-6736(23)02268-7",
+    "origin": "findings.csv:C3-LTR-007",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  },
+  {
+    "url": "https://www.techtransfer.nih.gov/sites/default/files/documents/pdfs/NIH_Decision_Xtandi_March-In_Request(2023)",
+    "origin": "findings.csv:F1-PUB-006",
+    "status": 200,
+    "method": "HEAD",
+    "ok": true
+  }
+]

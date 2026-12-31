@@ -1,0 +1,4 @@
+{
+  "note": "55 of 189 URLs returned 403 to the automated checker (bot mitigation on publisher and agency sites: AACR, JAMA, Health Affairs, GAO, nih.gov); these were fetched by the research lanes with a browser-like client or via PubMed/Europe PMC. 1 returns 405 because the NIH RePORTER endpoint is POST-only. The remaining 404s are recorded below.",
+  "checks": "data/source_checks.json"
+}

@@ -1,0 +1,690 @@
+[
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Bristol-Myers Squibb",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2013-06-11",
+    "primaryCompletionDate": "2016-08-01",
+    "completionDate": "2024-04-19",
+    "resultsFirstPostDate": "2017-09-26",
+    "enrollment": 945,
+    "primaryOutcomes": [
+      "Progression Free Survival (PFS)",
+      "Overall Survival (OS)",
+      "Rate of Overall Survival",
+      "Rate of Progression-Free Survival"
+    ],
+    "conditions": [
+      "Unresectable or Metastatic Melanoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From randomization until disease progression or death, whichever occurred first (assessed up to February 2015, approximately 20 months)",
+      "From randomization to date of death (Assessed up to September 2016, approximately 39 months)",
+      "24 months",
+      "24 months"
+    ],
+    "nct_id": "NCT01844505",
+    "trial_acronym": "CheckMate 067",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Overall survival",
+    "csv_published_doi": "10.1056/NEJMoa1910836",
+    "days_completion_to_results_post": 421,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Merck Sharp & Dohme LLC",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2014-08-25",
+    "primaryCompletionDate": "2016-05-09",
+    "completionDate": "2021-05-27",
+    "resultsFirstPostDate": "2017-07-07",
+    "enrollment": 305,
+    "primaryOutcomes": [
+      "Progression Free Survival (PFS) Rate at Month 6"
+    ],
+    "conditions": [
+      "Non-Small Cell Lung Carcinoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Month 6"
+    ],
+    "nct_id": "NCT02142738",
+    "trial_acronym": "KEYNOTE-024",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Overall survival",
+    "csv_published_doi": "10.1200/JCO.21.00174",
+    "days_completion_to_results_post": 424,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "leadSponsor": "AstraZeneca",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2015-10-21",
+    "primaryCompletionDate": "2022-04-11",
+    "completionDate": "2029-01-31",
+    "resultsFirstPostDate": "2021-07-27",
+    "enrollment": 682,
+    "primaryOutcomes": [
+      "Assess the Efficacy of AZD9291 Compared to Placebo as Measured by Disease Free Survival (DFS)."
+    ],
+    "conditions": [
+      "Stage IB-IIIA Non-small Cell Lung Carcinoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Up to approximately 5 years after the first patient is randomized (maximum follow up of 70 months)"
+    ],
+    "nct_id": "NCT02511106",
+    "trial_acronym": "ADAURA",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Disease-free survival then overall survival",
+    "csv_published_doi": "10.1056/NEJMoa2027071; 10.1056/NEJMoa2304594",
+    "days_completion_to_results_post": -258,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Kite, A Gilead Company",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2015-04-21",
+    "primaryCompletionDate": "2023-07-27",
+    "completionDate": "2023-07-27",
+    "resultsFirstPostDate": "2021-11-23",
+    "enrollment": 307,
+    "primaryOutcomes": [
+      "Phase 1 Study: Number of Participants Experiencing Adverse Events (AEs) Defined as Dose Limiting Toxicities (DLTs)",
+      "Phase 2 Pivotal Study (Cohorts 1 and 2): Overall Response Rate (ORR) as Assessed by Investigator Per Revised International Working Group (IWG) Response Criteria for Malignant Lymphoma",
+      "Phase 2 Safety Management Study (Cohort 3): Percentage of Participants With Treatment-Emergent Cytokine Release Syndrome (CRS) and Neurologic Toxicities by Severity Grades",
+      "Phase 2 Safety Management Study (Cohort 4): Percentage of Participants With Treatment-Emergent CRS and Neurologic Toxicities by Severity Grades",
+      "Phase 2 Safety Management Study (Cohort 5): Percentage of Participants With Treatment-Emergent CRS and Neurologic Toxicities by Severity Grades",
+      "Phase 2 Safety Management Study (Cohort 6): Percentage of Participants With Treatment-Emergent CRS and Neurologic Toxicities by Severity Grades"
+    ],
+    "conditions": [
+      "Refractory Diffuse Large B Cell Lymphoma (DLBCL)",
+      "Relapsed Diffuse Large B-Cell Lymphoma",
+      "Transformed Follicular Lymphoma (TFL)",
+      "Primary Mediastinal B-cell Lymphoma (PMBCL)",
+      "High Grade B-cell Lymphoma (HGBCL)"
+    ],
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "primaryOutcomeTimes": [
+      "First infusion date of axicabtagene ciloleucel up to 30 days",
+      "First infusion date of axicabtagene ciloleucel up to last follow-up visit (maximum duration: 7.7 years)",
+      "First infusion date of axicabtagene ciloleucel up to last follow-up visit (maximum duration: 6.8 years)",
+      "First infusion date of axicabtagene ciloleucel up to last follow-up visit (maximum duration: 5.4 years)",
+      "First infusion date of axicabtagene ciloleucel up to last follow-up visit (maximum duration: 4.4 years)",
+      "First infusion date of axicabtagene ciloleucel up to last follow-up visit (maximum duration: 4.1 years)"
+    ],
+    "nct_id": "NCT02348216",
+    "trial_acronym": "ZUMA-1",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Objective response rate",
+    "csv_published_doi": "10.1182/blood.2022018893",
+    "days_completion_to_results_post": -611,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Hoffmann-La Roche",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2001-11",
+    "primaryCompletionDate": "2005-03",
+    "completionDate": "2015-06",
+    "resultsFirstPostDate": "2017-04-27",
+    "enrollment": 5099,
+    "primaryOutcomes": [
+      "Percentage of Participants With Disease-Free Survival (DFS) Events in Herceptin 1-Year Arm Compared to Observation: 1-Year Median Follow-Up",
+      "Percentage of Participants With DFS Events in Herceptin 2-Year Arm Compared to Observation: 1-Year Median Follow-Up",
+      "DFS Rate According to Kaplan-Meier Analysis in Herceptin 1-Year Arm Compared to Observation: 1-Year Median Follow-Up",
+      "DFS Rate According to Kaplan-Meier Analysis in Herceptin 2-Year Arm Compared to Observation: 1-Year Median Follow-Up",
+      "Percentage of Participants With DFS Events Compared to Observation: 8-Year Median Follow-Up",
+      "DFS Rate at Year 3 According to Kaplan-Meier Analysis Compared to Observation: 8-Year Median Follow-Up",
+      "DFS Rate at Year 5 According to Kaplan-Meier Analysis Compared to Observation: 8-Year Median Follow-Up",
+      "DFS Rate at Year 7 According to Kaplan-Meier Analysis Compared to Observation: 8-Year Median Follow-Up",
+      "DFS Rate at Year 8 According to Kaplan-Meier Analysis Compared to Observation: 8-Year Median Follow-Up",
+      "Percentage of Participants With DFS Events Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 3 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 5 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 7 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 8 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 9 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up",
+      "DFS Rate at Year 10 According to Kaplan-Meier Analysis Compared to Observation: 10-Year Maximum Follow-Up"
+    ],
+    "conditions": [
+      "Breast Cancer"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From Baseline until time of event (median of 1 year)",
+      "From Baseline until time of event (median of 1 year)",
+      "Year 2",
+      "Year 2",
+      "From Baseline until time of event (median of 8 years)",
+      "Year 3",
+      "Year 5",
+      "Year 7",
+      "Year 8",
+      "From Baseline until time of event (maximum of 10 years)",
+      "Year 3",
+      "Year 5",
+      "Year 7",
+      "Year 8",
+      "Year 9",
+      "Year 10"
+    ],
+    "nct_id": "NCT00045032",
+    "trial_acronym": "HERA",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Disease-free survival",
+    "csv_published_doi": "10.1016/S0140-6736(16)32616-2",
+    "days_completion_to_results_post": 4426,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Eastern Cooperative Oncology Group",
+    "sponsorClass": "NETWORK",
+    "startDate": "2002-01-29",
+    "primaryCompletionDate": "2006-11",
+    "completionDate": "2009-05",
+    "resultsFirstPostDate": "",
+    "enrollment": 722,
+    "primaryOutcomes": [
+      "Progression-Free Survival"
+    ],
+    "conditions": [
+      "Breast Cancer"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Assessed every 3 months for 2 years, then every 6 months for 3 years"
+    ],
+    "nct_id": "NCT00028990",
+    "trial_acronym": "E2100",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Progression-free survival",
+    "csv_published_doi": "10.1056/NEJMoa072113",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Hoffmann-La Roche",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2010-01",
+    "primaryCompletionDate": "2010-12",
+    "completionDate": "2015-07",
+    "resultsFirstPostDate": "2011-11-16",
+    "enrollment": 675,
+    "primaryOutcomes": [
+      "Overall Survival",
+      "Progression-free Survival"
+    ],
+    "conditions": [
+      "Malignant Melanoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From randomization (initiated January 2010) to December 30 2010. Median follow-up time in the vemurafenib group was 3.75 months (range 0.3 to 10.8) and in the dacarbazine group was 2.33 months (range <0.1 to 10.3).",
+      "From randomization (initiated January 2010) to December 30 2010."
+    ],
+    "nct_id": "NCT01006980",
+    "trial_acronym": "BRIM-3",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Overall survival",
+    "csv_published_doi": "10.1056/NEJMoa1103782",
+    "days_completion_to_results_post": 336,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "National Cancer Institute (NCI)",
+    "sponsorClass": "NIH",
+    "startDate": "2009-04-15",
+    "primaryCompletionDate": "2013-03-17",
+    "completionDate": "2013-03-17",
+    "resultsFirstPostDate": "2016-10-12",
+    "enrollment": 637,
+    "primaryOutcomes": [
+      "Overall Survival (OS)",
+      "Progression-free Survival (PFS)"
+    ],
+    "conditions": [
+      "Glioblastoma",
+      "Gliosarcoma",
+      "Supratentorial Glioblastoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From randomization to date of death or last follow-up. Analysis occurs after all 390 deaths have been reported.",
+      "From randomization to date of progression, death, or last follow-up for progression-free survival. Analysis occurs after all 390 deaths have been reported."
+    ],
+    "nct_id": "NCT00884741",
+    "trial_acronym": "RTOG 0825",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Progression-free survival then overall survival",
+    "csv_published_doi": "10.1056/NEJMoa1308573",
+    "days_completion_to_results_post": 1305,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Hoffmann-La Roche",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2009-06-29",
+    "primaryCompletionDate": "2013-02-28",
+    "completionDate": "2015-09-09",
+    "resultsFirstPostDate": "2013-05-20",
+    "enrollment": 921,
+    "primaryOutcomes": [
+      "Co-Primary: Progression-free Survival (PFS) as Assessed by Investigator",
+      "Co-Primary: Overall Survival (OS)"
+    ],
+    "conditions": [
+      "Glioblastoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Randomization until PFS Event [Until data cutoff= 31 March 2012 (up to 31.4 months)",
+      "Randomization until OS Event (Until data cutoff= 28 February 2013 [up to 42.2 months])"
+    ],
+    "nct_id": "NCT00943826",
+    "trial_acronym": "AVAglio",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Progression-free survival then overall survival",
+    "csv_published_doi": "10.1056/NEJMoa1308345",
+    "days_completion_to_results_post": 81,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "AstraZeneca",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2014-04",
+    "primaryCompletionDate": "2015-05",
+    "completionDate": "2016-10",
+    "resultsFirstPostDate": "2016-09-28",
+    "enrollment": 152,
+    "primaryOutcomes": [
+      "Assessment of the Efficacy of Selumetinib in Combination With Dacarbazine Compared With Placebo in Combination With Dacarbazine Measured as Progression Free Survival (PFS) Using BICR According to RECIST 1.1."
+    ],
+    "conditions": [
+      "Metastatic",
+      "Uveal Melanoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From Randomization, then every 6 weeks up until progression or death (whichever is sooner) assessed up to 15th May 2015"
+    ],
+    "nct_id": "NCT01974752",
+    "trial_acronym": "SUMIT",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Progression-free survival",
+    "csv_published_doi": "10.1200/JCO.2017.74.1090",
+    "days_completion_to_results_post": 502,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Bristol-Myers Squibb",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2014-02-07",
+    "primaryCompletionDate": "2019-06-17",
+    "completionDate": "2024-06-21",
+    "resultsFirstPostDate": "2022-06-29",
+    "enrollment": 529,
+    "primaryOutcomes": [
+      "Percentage of Participants With Drug-Related Adverse Events Leading to Discontinuation by Worst CTC Grade for All Treated Participants in Cohorts 1, 1b, 1c and 1d Who Permanently Discontinued Study Medication Prior to Completing Four Doses",
+      "Percentage of Participants With Adverse Events (Worst Grade) in Cohorts 1, 1b, 1c and 1d",
+      "Percentage of Participants With Serious Adverse Events (Worst Grade) in Cohorts 1, 1b, 1c and 1d",
+      "Percentage of Participants With Specific Laboratory Abnormalities in Liver Tests in Cohorts 1, 1b, 1c and 1d",
+      "Percentage of Participants With Specific Laboratory Abnormalities in Thyroid Tests in Cohorts 1, 1b, 1c and 1d",
+      "Overall Survival (OS) for Cohort 2"
+    ],
+    "conditions": [
+      "Recurrent Glioblastoma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Includes events reported between first dose and 30 days after last dose of study therapy (up to 3 doses, up to approximately 2 months)",
+      "From first dose to 30 days post last dose (up to approximately 34 months).",
+      "From first dose to 30 days post last dose (up to approximately 34 months).",
+      "From first dose to 30 days post last dose (up to approximately 34 months).",
+      "From first dose to 30 days post last dose (up to approximately 34 months).",
+      "Time between the date of randomization and the date of death due to any cause (up to up to 17Jun2019, approximately 5 years)"
+    ],
+    "nct_id": "NCT02017717",
+    "trial_acronym": "CheckMate 143",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Overall survival",
+    "csv_published_doi": "10.1001/jamaoncol.2020.1024",
+    "days_completion_to_results_post": 1108,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "TERMINATED",
+    "leadSponsor": "Gilead Sciences",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2020-09-09",
+    "primaryCompletionDate": "2023-09-13",
+    "completionDate": "2023-09-13",
+    "resultsFirstPostDate": "2024-03-21",
+    "enrollment": 539,
+    "primaryOutcomes": [
+      "Percentage of Participants With Complete Remission (CR)",
+      "Overall Survival (OS)"
+    ],
+    "conditions": [
+      "Myelodysplastic Syndromes"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "From randomization up to 31.01 months",
+      "From randomization up to 32.62 months"
+    ],
+    "nct_id": "NCT04313881",
+    "trial_acronym": "ENHANCE",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": 190,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "leadSponsor": "ModernaTX, Inc.",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2019-07-18",
+    "primaryCompletionDate": "2032-11-21",
+    "completionDate": "2032-11-21",
+    "resultsFirstPostDate": "",
+    "enrollment": 267,
+    "primaryOutcomes": [
+      "Recurrence-Free Survival (RFS), Assessed Using Radiological Imaging"
+    ],
+    "conditions": [
+      "Melanoma"
+    ],
+    "phase": [
+      "PHASE2"
+    ],
+    "primaryOutcomeTimes": [
+      "Up to 7 years"
+    ],
+    "nct_id": "NCT03897881",
+    "trial_acronym": "",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "Recurrence-free survival",
+    "csv_published_doi": "10.1016/S0140-6736(23)02268-7",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "leadSponsor": "Amgen",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2021-12-01",
+    "primaryCompletionDate": "2027-12-30",
+    "completionDate": "2027-12-30",
+    "resultsFirstPostDate": "",
+    "enrollment": 222,
+    "primaryOutcomes": [
+      "Part 1 Only: Objective Response (OR) per Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 by Investigator",
+      "Part 1 and Part 3 Only: Number of Participants who Experience One or More Treatment-emergent Adverse Events",
+      "Part 1 Only: Serum Concentrations of Tarlatamab",
+      "Part 1 and Part 2 Only: Objective Response (OR) per Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 by Blinded Independent Central Review (BICR)"
+    ],
+    "conditions": [
+      "Relapsed/Refractory Small Cell Lung Cancer"
+    ],
+    "phase": [
+      "PHASE2"
+    ],
+    "primaryOutcomeTimes": [
+      "Up to a maximum of 61 months",
+      "Up to a maximum of 61 months",
+      "Up to a maximum of 24 months",
+      "Up to a maximum of 61 months"
+    ],
+    "nct_id": "NCT05060016",
+    "trial_acronym": "DeLLphi-301",
+    "topic": "treatment-effectiveness",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "TERMINATED",
+    "leadSponsor": "Fox Chase Cancer Center",
+    "sponsorClass": "OTHER",
+    "startDate": "2017-06-08",
+    "primaryCompletionDate": "2020-09-09",
+    "completionDate": "2020-09-09",
+    "resultsFirstPostDate": "2026-10-14",
+    "enrollment": 19,
+    "primaryOutcomes": [
+      "Progression Free Survival (PFS) Rate at 12 Weeks",
+      "Objective Response Rate (ORR) as Determined by Response Criteria In Solid Tumors (RECIST) 1.1 Criteria"
+    ],
+    "conditions": [
+      "Endometrial Cancer"
+    ],
+    "phase": [
+      "PHASE2"
+    ],
+    "primaryOutcomeTimes": [
+      "12 weeks",
+      "1-2 years"
+    ],
+    "nct_id": "NCT03099499",
+    "trial_acronym": "",
+    "topic": "clinical-trial-transparency",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": 2226,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "Sun Yat-sen University",
+    "sponsorClass": "OTHER",
+    "startDate": "2012-06",
+    "primaryCompletionDate": "2023-09",
+    "completionDate": "2023-09",
+    "resultsFirstPostDate": "",
+    "enrollment": 186,
+    "primaryOutcomes": [
+      "recurrence free survival rate"
+    ],
+    "conditions": [
+      "Bladder Cancer"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "60 months"
+    ],
+    "nct_id": "NCT01627197",
+    "trial_acronym": "",
+    "topic": "clinical-trial-transparency",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": true,
+    "overallStatus": "TERMINATED",
+    "leadSponsor": "Northwestern University",
+    "sponsorClass": "OTHER",
+    "startDate": "2006-08-28",
+    "primaryCompletionDate": "2012-07-16",
+    "completionDate": "2013-06-04",
+    "resultsFirstPostDate": "2018-10-09",
+    "enrollment": 14,
+    "primaryOutcomes": [
+      "Maximum Tolerated Dose as Measured by the Number of Dose Limiting Toxicities Seen in Cohort."
+    ],
+    "conditions": [
+      "Lymphoma"
+    ],
+    "phase": [
+      "PHASE1"
+    ],
+    "primaryOutcomeTimes": [
+      "From the day that the first treatment is given through the first 28 day period for each patient."
+    ],
+    "nct_id": "NCT00369629",
+    "trial_acronym": "",
+    "topic": "clinical-trial-transparency",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": 2276,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "WITHDRAWN",
+    "leadSponsor": "Burzynski Research Institute",
+    "sponsorClass": "OTHER",
+    "startDate": "2011-12",
+    "primaryCompletionDate": "2016-12",
+    "completionDate": "2018-12",
+    "resultsFirstPostDate": "",
+    "enrollment": 0,
+    "primaryOutcomes": [
+      "Progression free survival (PFS)"
+    ],
+    "conditions": [
+      "Optic Nerve Glioma"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "5 years"
+    ],
+    "nct_id": "NCT01260103",
+    "trial_acronym": "",
+    "topic": "clinical-trial-transparency",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  },
+  {
+    "hasResults": false,
+    "overallStatus": "COMPLETED",
+    "leadSponsor": "AbbVie",
+    "sponsorClass": "INDUSTRY",
+    "startDate": "2014-04-10",
+    "primaryCompletionDate": "2017-01-03",
+    "completionDate": "2019-11-20",
+    "resultsFirstPostDate": "",
+    "enrollment": 970,
+    "primaryOutcomes": [
+      "Overall Survival (OS) in current smokers"
+    ],
+    "conditions": [
+      "Squamous Non-Small Cell Lung Cancer"
+    ],
+    "phase": [
+      "PHASE3"
+    ],
+    "primaryOutcomeTimes": [
+      "Up to 3 years from first dose of study drug"
+    ],
+    "nct_id": "NCT02106546",
+    "trial_acronym": "",
+    "topic": "clinical-trial-transparency",
+    "csv_primary_completion_date": "",
+    "csv_has_results": "",
+    "csv_published_primary_endpoint": "",
+    "csv_published_doi": "",
+    "days_completion_to_results_post": null,
+    "registry_matches_csv_has_results": ""
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "claim_id": "V15",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pubmed.ncbi.nlm.nih.gov/28207928/",
+    "record_says": "Lundh A, Lexchin J, Mintzes B, Schroll JB, Bero L. Cochrane Database Syst Rev 2017;2:MR000033 (16 Feb 2017). 'in total the review contains 75 included papers. Industry sponsored studies more often had favorable efficacy results, RR: 1.27 (95% CI: 1.17 to 1.37) (25 papers) (moderate quality evidence) ... more often favorable conclusions RR: 1.34 (95% CI: 1.19 to 1.51) (29 papers) (low quality evidence)'. Methods: 'We calculated pooled risk ratios (RR) for dichotomous data (with 95% confidence intervals)'.",
+    "problem_with_claim": "Nothing material. Nits: '75 included papers' not '75 studies'; 'favourable efficacy results' means sponsor-favouring results; pooled estimates rest on subsets of 25 and 29 papers; evidence graded moderate (efficacy) and low (conclusions). Claim omits the authors' risk-of-bias findings: no difference on sequence generation, allocation concealment, follow-up or selective outcome reporting, industry studies more often low risk of bias from blinding (RR 1.25, 1.05-1.50), and industry bias 'cannot be explained by standard Risk of bias assessments'.",
+    "corrections_or_updates": "None. PubMed indexes as UpdateOf pub2 (2012) with no UpdateIn; Crossref shows no later version of 14651858.mr000033 (base, pub2, pub3 only). The 2018 Intensive Care Med paper by the same authors is not a Cochrane update.",
+    "alternative_explanation": "Pooled RRs are associations across heterogeneous paper-level sponsorship comparisons; sponsorship may correlate with study quality, product type or publication venue. Causation is the authors' inference.",
+    "corrected_claim_text": "Lundh, Lexchin, Mintzes, Schroll and Bero (Cochrane 2017, 10.1002/14651858.MR000033.pub3), pooling 75 included papers, found industry-sponsored drug and device studies more often reported sponsor-favourable efficacy results (RR 1.27, 95% CI 1.17-1.37; 25 papers; moderate-quality evidence) and conclusions (RR 1.34, 95% CI 1.19-1.51; 29 papers; low-quality evidence), with no difference on most standard risk-of-bias domains."
+  },
+  {
+    "claim_id": "V16",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://www.science.org/content/article/errors-found-dozens-papers-top-scientists-dana-farber-cancer-institute ; https://www.statnews.com/2024/01/22/dana-farber-research-retractions-corrections/",
+    "record_says": "Science 22 Jan 2024, quoting DFCI research integrity officer Barrett Rollins: 'DFCI has requested retractions for six papers and corrections in 31 others for which the DFCI authors have primary responsibility for the potential data errors ... DFCI is still investigating 16 other papers that contain data from the labs of other DFCI and Harvard researchers ... Three of the questioned papers did not contain any data anomalies.' STAT 22 Jan 2024: six retractions and 31 corrections confirmed by email, involving 'four top scientists ... CEO Laurie Glimcher, COO William Hahn, ... Irene Ghobrial and Kenneth Anderson'; blogger Sholto David's 2 Jan post flagged 57 papers.",
+    "problem_with_claim": "Nothing material on numbers, date or named researchers. Qualifications: the 16 under review contain data from other DFCI and Harvard labs, and three papers were cleared; the figures were given in statements to reporters (WSJ/STAT/Science) - no standalone dana-farber.org newsroom release carrying the counts was found. Also these were institute requests to journals, not completed retractions.",
+    "corrections_or_updates": "None; counts unchanged in later coverage (CNN, WBUR, Washington Post, 22-23 Jan 2024). Retraction notices could not be confirmed: PubMed 'Retracted Publication'[pt] queries for Hahn/Glimcher/Ghobrial/Anderson 2024-2026 returned 0, and OpenAlex is_retracted:true for the same names 2023-2026 returned 0; notice wording and author agreement therefore unchecked.",
+    "alternative_explanation": "A snapshot of an evolving process: the retraction count rose from one paper reported by STAT on 19 Jan 2024 to six on 22 Jan after WSJ reporting; requests may not translate into executed retractions.",
+    "corrected_claim_text": "On 22 January 2024 Dana-Farber said (via research integrity officer Barrett Rollins) that it had requested retractions of 6 papers and corrections of 31 others for which four researchers (Glimcher, Hahn, Ghobrial, Anderson) had primary responsibility, was still investigating 16 papers containing data from other DFCI and Harvard labs, and had cleared three; these were requests to journals, not completed retractions."
+  },
+  {
+    "claim_id": "V17",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://www.federalregister.gov/documents/2015/11/09/2015-28437/findings-of-research-misconduct ; https://www.justice.gov/usao-mdnc/pr/duke-university-agrees-pay-us-1125-million-settle-false-claims-act-allegations-related",
+    "record_says": "ORI notice, 80 FR 69230, 9 Nov 2015: 'ORI found that Dr. Anil Potti, former Associate Professor of Medicine, Duke, engaged in research misconduct'; item 3 lists nine published papers (Blood 107:1391; NEJM 355:570; Nat Med 12:1294; JCO 25:4350; Lancet Oncol 8:1071; JAMA 299:1574; PLoS One 3:e1908; PNAS 105:19432; Clin Cancer Res 15:7553), all retracted. DOJ 25 Mar 2019: 'Duke University has agreed to pay the government $112.5 million' resolving allegations of 'falsified or fabricated data or statements in 30 grants' (2006-2018), 'research related to mice conducted by a Duke research technician in its Airway Physiology Laboratory'; Potti is not named; case United States ex rel. Thomas v. Duke University.",
+    "problem_with_claim": "Nothing on dates, amount, counts or separation of the two matters. Caveat carried by the records: Potti 'neither admits nor denies ORI's findings of research misconduct; the settlement is not an admission of liability'; the agreement was effective 23 Sep 2015; DOJ states settled claims 'are allegations only, and there has been no determination of liability'.",
+    "corrections_or_updates": "None found.",
+    "alternative_explanation": "The two cases are frequently conflated in secondary coverage because Potti is Duke's best-known misconduct case; the DOJ release attributes the settlement to unrelated mouse/Airway Physiology Lab data across NIH and EPA grants, with whistleblower Joseph Thomas receiving $33,750,000.",
+    "corrected_claim_text": "On 9 November 2015 ORI (80 FR 69230) published a finding that Anil Potti engaged in research misconduct, listing nine published papers, under a settlement in which he neither admitted nor denied the findings. The $112.5m Duke False Claims Act settlement of 25 March 2019 (allegations only, no determination of liability) concerned a separate matter - falsified mouse data from a technician in Duke's Airway Physiology Laboratory across 30 NIH/EPA grants, 2006-2018 - and does not name Potti."
+  },
+  {
+    "claim_id": "V18",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941872/ (PMID 27273827)",
+    "record_says": "mBio 7(3):e00809-16, 7 Jun 2016, Bik EM, Casadevall A, Fang FC. 'A total of 20,621 research papers containing the search term Western blot from 40 different journals and 14 publishers were examined... Overall, 782 (3.8%) of these papers were found to include at least one figure containing inappropriate duplications.' 'In PLoS One ... 4.3% ... whereas the percentage of papers with image duplication ranged from 0.3% (Journal of Cell Biology) to 12.4% (International Journal of Oncology) among the other journals, with a mean of 4.4% in the last decade.' Abstract adds 'with at least half exhibiting features suggestive of deliberate manipulation'.",
+    "problem_with_claim": "Nothing material. Nuances: the 0.3%-12.4% range excludes PLoS One (4.3%), which supplied 8,138 of 20,621 papers (39.5%); outcome is >=1 figure with inappropriate duplication of photographic images including repositioning/alteration; no aggregate cancer-biology percentage is reported, as the claim states.",
+    "corrections_or_updates": "None (no erratum or correction linked in PubMed).",
+    "alternative_explanation": "The 3.8% is not a general biomedical prevalence: sample is a PubMed 'Western blot' search skewed to 2013-2014 and dominated by one journal; authors state the false-negative rate could not be determined; Category I simple duplication (e.g. reused loading controls) was counted, inflating the figure relative to a fraud-only definition.",
+    "corrected_claim_text": "In a visual screen of 20,621 papers matching a 'Western blot' search across 40 journals (14 publishers, 1995-2014), Bik, Casadevall and Fang (mBio 2016, 10.1128/mBio.00809-16) found 782 (3.8%) contained at least one figure with inappropriate image duplication, with journal rates from 0.3% (J Cell Biol) to 12.4% (Int J Oncol) excluding PLoS One (4.3%); no single cancer-biology rate was reported."
+  },
+  {
+    "claim_id": "V19",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2774436 ; https://pubmed.ncbi.nlm.nih.gov/33377904/ ; https://pubmed.ncbi.nlm.nih.gov/35696634/",
+    "record_says": "JAMA Oncol 2021;7(3):440-444, doi:10.1001/jamaoncol.2020.6591: 'In 2014 to 2019, there were 15 585 medical oncologists who received a total of 2.2 million industry payments with a total value of $509 million' (Table 1: 2,209,337 payments; $509,153,590). Table 2 consulting: 60,977 payments (2.8%), $158,520,168 (31.1%), 'Estimated yearly % change' 13.7 (12.4 to 15.0). Wright et al., JCO Oncol Pract 2022 (10.1200/OP.21.00756): 139 medical oncologists receiving >$100,000 in general payments in 2018 'represent 1% of all US medical oncologists (N = 10,620) yet account for 37% of all industry payments in 2018'.",
+    "problem_with_claim": "Nothing material. Nits: totals are 2,209,337 payments and $509,153,590; 15,585 is the cumulative six-year cohort of licensed US medical oncologists in practice in 2014 who received any payment, not an annual count; the 13.7% is the estimated yearly change in the total value of consulting payments (category-level), not per-physician fee growth; the 139/1%/37% figures are from JCO Oncology Practice 2022 and are 2018-only general payments over $100,000.",
+    "corrections_or_updates": "None; a 2021 comment/reply exchange (JAMA Oncol 2021;7(7):1072-1074) does not change the figures.",
+    "alternative_explanation": "Open Payments covers only reportable transfers of value, is industry-reported, and the cohort shrinks as physicians leave practice (recipients fell from 10,498 in 2014 to 8,918 in 2019), which mechanically raises per-physician averages; no causal link to prescribing is established.",
+    "corrected_claim_text": "Between 2014 and 2019, 15,585 US medical oncologists received 2,209,337 industry payments totalling $509.2 million (Tarras et al., JAMA Oncol 2021), with the total value of consulting payments rising an estimated 13.7% per year (95% CI 12.4-15.0) though consulting was 2.8% of payment volume; separately, in 2018, 139 medical oncologists (1% of 10,620) received 37% of all industry payments to medical oncologists (Wright et al., JCO Oncol Pract 2022)."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "claim_id": "V1",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&filter.overallStatus=COMPLETED&filter.advanced=AREA[PrimaryCompletionDate]RANGE[2016-01-01,2021-12-31] AND AREA[StudyType]INTERVENTIONAL&countTotal=true",
+    "record_says": "totalCount=13086 completed interventional studies; with AREA[HasResults]true totalCount=4466; 13086-4466=8620 (65.87%) without results.",
+    "problem_with_claim": "Arithmetic exact; framing overstates: query.cond=cancer is a synonym/text condition search, overallStatus is sponsor-reported, denominator includes non-FDAAA-applicable trials (phase 1, non-US, non-drug) never required to post, 'no results' counts only ClinicalTrials.gov results sections and ignores journal/other-registry results.",
+    "corrections_or_updates": "none; live counts unchanged as of 2026-12-31",
+    "alternative_explanation": "High missing rate partly reflects exempt/non-ACT trials in the denominator; restricting to FDA-regulated ACTs would lower the percentage.",
+    "corrected_claim_text": "Of 13,086 completed interventional studies matching a ClinicalTrials.gov 'cancer' condition search with a primary completion date in 2016-2021, 8,620 (65.9%) had no results section posted on ClinicalTrials.gov as of December 2026; the set includes trials outside FDAAA 801's reporting mandate."
+  },
+  {
+    "claim_id": "V2",
+    "verdict": "PARTIALLY-VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cancer&filter.overallStatus=COMPLETED&filter.advanced=AREA[PrimaryCompletionDate]RANGE[2016-01-01,2021-12-31] AND AREA[StudyType]INTERVENTIONAL AND AREA[HasResults]true (all 4,466 records pulled)",
+    "record_says": "Own computation on all 4,466: median gap 555 days (559 if month imputed to 1st), 11.35% <=365 days. On the 3,651 trials with day-precision dates for both fields: median 538 days, 400/3651=10.96% <=365 days.",
+    "problem_with_claim": "538 and 11.0% reproduce exactly only on the 3,651-trial day-precision subset (81.8% of results-posted trials); 815 month/quarter-only trials are silently excluded. Full-set median is ~555-559 days, 11.3%. Also 29 trials have results posted before primary completion (negative gaps).",
+    "corrections_or_updates": "none",
+    "alternative_explanation": "Date precision is not random (month-only dates cluster in older/non-US trials), and the 365-day proxy ignores lawful delay certifications/extensions.",
+    "corrected_claim_text": "Among 3,651 completed results-posted cancer trials with day-precision dates, median gap from primary completion to results first posted was 538 days and 11.0% posted within 365 days; across all 4,466 results-posted trials the median was ~555 days (11.3% within 365 days)."
+  },
+  {
+    "claim_id": "V3",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://clinicaltrials.gov/api/v2/studies?filter.advanced=AREA[FDAAA801Violation]true&pageSize=25 ; https://www.fda.gov/science-research/fdas-role-clinicaltrialsgov-information/clinicaltrialsgov-notices-noncompliance",
+    "record_says": "API totalCount=11; the 11 NCT IDs match FDA's public table row for row (notices dated 04/27/2021 through 10/19/2026; content current as of 10/30/2026). FDA states authority for civil money penalties, injunctions, criminal prosecution; no penalty documented.",
+    "problem_with_claim": "Count exact. 'No civil monetary penalty on the public record' is absence of evidence, not a documented certification; also the registry flag reflects currently listed notices only, and the count measures notices, not the thousands of overdue trials never noticed.",
+    "corrections_or_updates": "none; 11 is current, including two October 2026 notices",
+    "alternative_explanation": "Eleven notices in two decades reflects enforcement policy choice, not statutory impossibility; FDA can refer to DOJ for penalties of up to $10,000/day.",
+    "corrected_claim_text": "FDA has issued 11 Notices of Noncompliance under FDAAA 801 (all on its public table and flagged via ClinicalTrials.gov fdaaa801Violation), and no civil money penalty has been publicly documented, though FDA has authority to seek penalties up to $10,000 per day."
+  },
+  {
+    "claim_id": "V4",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://doi.org/10.1001/jamanetworkopen.2023.13819 (Crossref metadata/abstract; PubMed 37195664)",
+    "record_says": "'Of 755 included trials, 145 (19.2%) had PEP changes found by at least 1 of the 3 detection methods. Of the 145 trials with PEP changes, 102 (70.3%) did not have PEP changes disclosed within the manuscript.' 3 methods: CT.gov tracked-changes history, self-reported in article, protocol documents. Complete phase 3 oncology RCTs registered on ClinicalTrials.gov, inception-Feb 2020.",
+    "problem_with_claim": "Nothing in numbers or wording. Scope nuance: the 755 are registered complete phase 3 oncology RCTs on ClinicalTrials.gov, not all phase 3 RCTs. '70.3% undisclosed' is of the 145 changed trials, not of 755 (claim wording is consistent).",
+    "corrections_or_updates": "none; no erratum or correction in Crossref, PubMed or Europe PMC",
+    "alternative_explanation": "Detection depends on protocol availability (31.8% with multiple protocols vs 16.1% with none), so 19.2% is a floor.",
+    "corrected_claim_text": "In 755 complete phase 3 oncology RCTs registered on ClinicalTrials.gov (inception-February 2020), Florez et al. (JAMA Netw Open 2023) found 145 (19.2%) had a primary endpoint change detectable by at least one of three methods, and 102 of those 145 (70.3%) did not disclose it in the manuscript."
+  },
+  {
+    "claim_id": "V5",
+    "verdict": "VERIFIED",
+    "confidence": "HIGH",
+    "record_url": "https://www.federalregister.gov/documents/2012/02/27/2012-4424/final-decision-on-withdrawal-of-breast-cancer-indication-for-avastin-bevacizumab-following-public ; FDA OND memo https://www.fda.gov/media/79525/download",
+    "record_says": "FR 77 FR 11554: 'Withdrawal of AVASTIN's breast cancer indication was effective November 18, 2011'; 'on November 18, 2011, the Commissioner issued a final decision withdrawing approval of AVASTIN's MBC indication'; confirmatory trials AVADO and RIBBON1 'failed to verify AVASTIN's clinical benefit'; all four trials failed to show statistically significant OS prolongation.",
+    "problem_with_claim": "Citation date: 77 FR 11554 was published 27 Feb 2012 as the notice announcing availability of the decision; the effective/decision date is 18 Nov 2011. Reasoning slightly simplified: FDA found the trials failed to verify clinical benefit (risk/benefit), not only 'small PFS gains, no OS gain'; preceded by Dec 2010 proposal, June 2011 hearing, July 2010 ODAC 12-1 vote.",
+    "corrections_or_updates": "none; indication remains withdrawn",
+    "alternative_explanation": "Accelerated approval rested on PFS (E2100); confirmatory AVADO/RIBBON1 showed smaller PFS gains with no OS benefit, so withdrawal follows the accelerated-approval verification standard.",
+    "corrected_claim_text": "After a June 2011 hearing, FDA issued a final decision effective 18 November 2011 withdrawing the breast cancer indication for Avastin (bevacizumab) because the confirmatory trials AVADO and RIBBON1 failed to verify clinical benefit, showing only modest PFS gain, no OS gain and added toxicity (77 FR 11554, published 27 February 2012)."
+  }
+]
